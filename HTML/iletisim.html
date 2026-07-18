@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İletişim — Ad Soyad</title>
+<meta name="description" content="Benimle iletişime geç.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="tabbar">
+  <div class="tabbar-inner">
+    <div class="tab-logo">
+      <span class="dot"></span>
+      <span>ad-soyad</span>
+    </div>
+    <a class="tab" href="index.html">
+      <span class="file-dot"></span><span class="label">index.html</span>
+    </a>
+    <a class="tab" href="projeler.html">
+      <span class="file-dot"></span><span class="label">projeler.html</span>
+    </a>
+    <a class="tab active" href="iletisim.html">
+      <span class="file-dot"></span><span class="label">iletisim.html</span>
+    </a>
+    <div class="tabbar-cta">
+      <a class="btn-tiny" href="mailto:ornek@eposta.com">E-posta Gönder</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="file-label">iletisim/index.html</div>
+    <h1>Hadi konuşalım</h1>
+    <p>
+      Yeni bir proje, iş birliği fikri ya da sadece merhaba demek için aşağıdaki formu
+      doldurabilir ya da doğrudan e-posta atabilirsin. 24 saat içinde dönüş yapmaya çalışıyorum.
+    </p>
+  </div>
+</header>
+
+<section class="tight">
+  <div class="wrap contact-grid">
+
+    <div class="reveal">
+      <div class="contact-card">
+        <div class="lbl">E-POSTA</div>
+        <a class="val" href="mailto:ornek@eposta.com">ornek@eposta.com</a>
+      </div>
+      <div class="contact-card">
+        <div class="lbl">KONUM</div>
+        <div class="val">İstanbul, Türkiye</div>
+      </div>
+      <div class="contact-card">
+        <div class="lbl">SOSYAL</div>
+        <div class="social-row">
+          <a class="social-btn" href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="form-card">
+        <div class="terminal-bar">
+          <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+          <span class="tname">mesaj-gonder.sh</span>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">isim</label>
+            <input type="text" id="name" name="name" placeholder="Adın Soyadın" required>
+          </div>
+          <div class="field">
+            <label for="email">e-posta</label>
+            <input type="email" id="email" name="email" placeholder="sen@eposta.com" required>
+          </div>
+          <div class="field">
+            <label for="message">mesaj</label>
+            <textarea id="message" name="message" placeholder="Merhaba, seninle şunun hakkında konuşmak istiyorum…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Mesajı Gönder →</button>
+          <div class="form-note">// Bu form, mesajını e-posta uygulamanda hazırlar. Bir servise (ör. Formspree) bağlamak istersen action alanını güncelleyebilirsin.</div>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span class="mono">© <span data-year></span> Ad Soyad — tüm hakları saklıdır.</span>
+    <a class="mono" href="index.html">← Ana sayfaya dön</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
